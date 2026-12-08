@@ -13,6 +13,10 @@ export const campusDocuments = [
     title: "Arrival Information",
     href: "./documents/Arrival_Information.pdf",
   },
+  {
+    title: "Campus Map",
+    href: "./documents/campus_map.pdf",
+  },
 ];
 export const practicalDetails = [
   {
