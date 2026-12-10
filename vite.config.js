@@ -13,6 +13,12 @@ export default defineConfig({
           resolve(import.meta.dirname, `${page}.html`),
         ]),
       ),
+      output: {
+        assetFileNames: ({ originalFileNames }) =>
+          originalFileNames.includes("poster/poster.pdf")
+            ? "assets/poster.pdf"
+            : "assets/[name]-[hash].[ext]",
+      },
     },
   },
 });

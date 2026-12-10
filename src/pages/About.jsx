@@ -1,6 +1,7 @@
 import { aboutPage } from "../data/about";
 import { PageHeading } from "../components/Layout";
 import PeopleList from "../components/PeopleList";
+import posterUrl from "../../poster/poster.pdf?url";
 
 export default function About() {
   return (
@@ -11,6 +12,9 @@ export default function About() {
           {aboutPage.paragraphs.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
+          <p>
+            <a href={posterUrl}>Conference poster (PDF)</a>
+          </p>
         </div>
         {aboutPage.committees.map((committee) => (
           <section
